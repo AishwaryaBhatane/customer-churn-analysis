@@ -1,0 +1,501 @@
+customer_id,tenure_months,monthly_spend,num_logins_last_30_days,support_tickets,contract_type,payment_method,days_since_last_activity,churn
+1001,39,102.66,19,1,Monthly,Credit Card,58,0
+1002,29,20.96,17,3,Monthly,Credit Card,6,1
+1003,15,56.96,12,2,Monthly,Debit Card,32,0
+1004,43,71.77,23,1,Yearly,Net Banking,41,0
+1005,8,65.62,11,0,Monthly,Credit Card,48,0
+1006,21,47.55,21,1,Monthly,Net Banking,43,0
+1007,39,55.84,17,0,Monthly,Debit Card,39,0
+1008,19,50.14,23,3,Quarterly,Net Banking,31,0
+1009,23,48.21,13,2,Monthly,UPI,42,1
+1010,11,76.99,12,0,Quarterly,Net Banking,10,0
+1011,11,67.14,13,1,Monthly,Debit Card,30,0
+1012,24,46.14,8,3,Monthly,Debit Card,57,1
+1013,36,77.99,15,2,Monthly,Debit Card,52,1
+1014,40,66.15,13,1,Monthly,Net Banking,18,0
+1015,24,76.26,20,3,Monthly,UPI,24,1
+1016,3,72.59,12,4,Yearly,Credit Card,52,0
+1017,22,43.42,20,0,Quarterly,UPI,9,0
+1018,2,48.8,20,1,Yearly,Net Banking,31,1
+1019,24,74.95,18,1,Monthly,Net Banking,15,0
+1020,44,72.21,15,2,Yearly,Credit Card,4,0
+1021,30,59.58,18,2,Monthly,Net Banking,40,0
+1022,38,62.35,14,0,Monthly,Debit Card,9,0
+1023,2,85.55,12,2,Monthly,Debit Card,45,1
+1024,21,48.17,13,0,Monthly,Debit Card,9,0
+1025,33,70.94,12,4,Quarterly,Debit Card,26,0
+1026,12,55.96,6,1,Monthly,Debit Card,4,0
+1027,22,55.65,14,5,Monthly,Net Banking,17,0
+1028,44,81.98,19,1,Quarterly,Credit Card,16,0
+1029,25,76.51,14,1,Monthly,Credit Card,15,0
+1030,27,76.27,23,0,Monthly,Debit Card,35,0
+1031,42,86.11,16,1,Monthly,Net Banking,57,0
+1032,28,60.42,23,2,Quarterly,UPI,52,0
+1033,16,73.64,16,0,Quarterly,UPI,5,0
+1034,15,53.79,12,3,Monthly,Net Banking,55,1
+1035,47,66.48,11,4,Monthly,Debit Card,5,0
+1036,44,57.4,18,2,Monthly,Credit Card,20,0
+1037,3,61.94,14,5,Quarterly,Net Banking,15,1
+1038,37,71.9,17,2,Monthly,UPI,18,0
+1039,7,43.64,19,3,Monthly,UPI,47,1
+1040,21,101.85,11,1,Monthly,UPI,2,0
+1041,9,39.88,16,2,Monthly,Debit Card,29,0
+1042,39,35.72,9,0,Monthly,UPI,13,0
+1043,18,83.16,12,3,Quarterly,Net Banking,4,0
+1044,4,75.83,17,1,Monthly,Net Banking,42,1
+1045,25,72.48,9,3,Monthly,UPI,45,1
+1046,14,72.57,13,3,Quarterly,Net Banking,10,0
+1047,9,59.76,18,1,Quarterly,UPI,31,0
+1048,26,42.05,8,3,Monthly,UPI,41,0
+1049,2,61.52,17,0,Monthly,Credit Card,8,0
+1050,20,46.46,20,1,Monthly,Debit Card,3,0
+1051,28,79.5,15,0,Yearly,Debit Card,48,0
+1052,47,57.06,19,2,Monthly,Credit Card,46,1
+1053,7,43.49,17,1,Yearly,Credit Card,9,0
+1054,44,53.57,12,4,Quarterly,Debit Card,30,0
+1055,8,68.26,19,3,Monthly,UPI,53,0
+1056,47,48.73,17,1,Monthly,UPI,11,0
+1057,35,43.56,17,1,Monthly,Debit Card,35,1
+1058,14,64.87,16,4,Monthly,UPI,37,0
+1059,17,64.9,20,1,Monthly,Credit Card,42,0
+1060,36,49.86,19,1,Quarterly,UPI,13,0
+1061,40,50.58,13,1,Yearly,UPI,36,1
+1062,4,64.64,19,3,Monthly,Net Banking,56,1
+1063,2,31.04,16,1,Quarterly,Net Banking,13,1
+1064,6,31.85,17,2,Monthly,Net Banking,12,0
+1065,42,45.63,18,5,Monthly,UPI,37,0
+1066,4,55.73,18,1,Monthly,Debit Card,10,0
+1067,29,66.22,25,2,Quarterly,Credit Card,56,0
+1068,18,89.51,17,5,Yearly,UPI,9,0
+1069,26,77.15,13,1,Quarterly,Debit Card,52,0
+1070,44,56.8,8,4,Monthly,UPI,7,0
+1071,34,59.62,13,4,Monthly,Credit Card,2,0
+1072,10,39.95,18,1,Monthly,UPI,54,0
+1073,36,59.63,18,2,Monthly,Credit Card,56,1
+1074,14,54.23,15,3,Quarterly,UPI,23,0
+1075,31,66.45,17,6,Quarterly,Credit Card,39,0
+1076,15,43.46,14,0,Quarterly,UPI,40,0
+1077,8,70.39,17,4,Monthly,Credit Card,39,0
+1078,14,90.65,17,3,Monthly,Net Banking,21,1
+1079,23,57.82,24,1,Monthly,UPI,23,0
+1080,40,68.03,14,4,Monthly,UPI,29,0
+1081,21,73.8,14,1,Monthly,Debit Card,14,1
+1082,16,51.98,14,2,Quarterly,Debit Card,26,0
+1083,45,64.48,21,1,Quarterly,Credit Card,51,0
+1084,18,60.25,11,4,Monthly,UPI,5,0
+1085,47,61.95,17,3,Monthly,Credit Card,55,1
+1086,24,44.54,20,6,Monthly,Net Banking,31,1
+1087,26,60.49,26,1,Monthly,Debit Card,25,0
+1088,25,69.96,18,2,Quarterly,Credit Card,31,1
+1089,45,89.02,10,1,Monthly,Credit Card,50,0
+1090,41,79.19,22,2,Monthly,Debit Card,20,1
+1091,29,103.06,19,3,Monthly,UPI,44,0
+1092,15,44.65,9,3,Yearly,Credit Card,55,1
+1093,45,77.45,17,0,Monthly,Debit Card,17,0
+1094,1,63.67,11,1,Monthly,UPI,45,0
+1095,25,103.8,12,1,Monthly,Net Banking,2,1
+1096,7,43.83,13,4,Quarterly,Debit Card,25,0
+1097,9,43.21,14,1,Yearly,Credit Card,13,0
+1098,24,48.01,16,4,Monthly,Net Banking,58,0
+1099,1,17.52,18,0,Yearly,UPI,39,0
+1100,44,49.48,15,3,Yearly,UPI,28,0
+1101,8,44.82,10,1,Yearly,Debit Card,42,0
+1102,24,63.01,16,2,Quarterly,Debit Card,55,0
+1103,11,66.84,16,4,Quarterly,Debit Card,6,0
+1104,17,97.52,13,2,Monthly,UPI,3,1
+1105,8,79.01,9,1,Quarterly,Net Banking,58,0
+1106,35,48.46,4,1,Monthly,UPI,35,1
+1107,35,42.03,14,2,Quarterly,Credit Card,18,0
+1108,33,69.84,16,1,Monthly,UPI,11,0
+1109,5,33.6,19,2,Quarterly,Credit Card,54,1
+1110,42,96.63,11,1,Quarterly,Net Banking,20,0
+1111,39,83.59,17,2,Monthly,Debit Card,5,0
+1112,41,50.62,7,0,Quarterly,Debit Card,19,0
+1113,28,25.74,17,1,Monthly,UPI,22,0
+1114,7,87.08,13,4,Quarterly,Debit Card,59,1
+1115,9,57.71,15,3,Monthly,Net Banking,19,0
+1116,8,84.76,14,2,Monthly,Debit Card,47,0
+1117,12,28.11,15,2,Yearly,UPI,16,0
+1118,34,48.01,8,1,Monthly,Net Banking,24,0
+1119,33,60.1,12,5,Quarterly,Credit Card,41,0
+1120,23,60.94,20,0,Monthly,UPI,4,0
+1121,24,51.0,11,2,Monthly,Credit Card,15,0
+1122,37,72.46,17,3,Monthly,Net Banking,25,0
+1123,35,38.65,16,1,Monthly,UPI,44,0
+1124,44,57.15,11,2,Monthly,UPI,55,0
+1125,40,62.41,8,4,Monthly,Net Banking,35,1
+1126,22,70.29,12,3,Monthly,Debit Card,55,0
+1127,27,74.23,20,2,Monthly,UPI,14,0
+1128,35,37.51,18,1,Yearly,UPI,49,0
+1129,1,29.32,13,3,Yearly,Credit Card,19,0
+1130,35,85.55,20,2,Monthly,Debit Card,38,1
+1131,37,66.65,14,1,Quarterly,Credit Card,36,0
+1132,47,45.03,15,0,Monthly,Credit Card,7,0
+1133,14,91.02,21,0,Quarterly,Debit Card,30,0
+1134,3,62.31,12,2,Quarterly,Debit Card,19,0
+1135,1,83.59,21,0,Yearly,Net Banking,49,0
+1136,5,61.35,16,1,Monthly,Debit Card,25,0
+1137,26,101.21,18,0,Quarterly,UPI,16,0
+1138,14,95.11,11,0,Monthly,Debit Card,47,0
+1139,39,55.02,27,2,Yearly,Net Banking,54,0
+1140,27,79.43,20,2,Monthly,Net Banking,40,1
+1141,9,72.91,12,4,Quarterly,Net Banking,51,1
+1142,15,87.37,14,4,Quarterly,Debit Card,8,0
+1143,15,40.7,13,0,Quarterly,Debit Card,18,0
+1144,26,73.72,10,2,Monthly,Credit Card,28,0
+1145,42,81.17,26,1,Yearly,Credit Card,16,0
+1146,13,24.83,17,2,Monthly,UPI,52,1
+1147,32,36.33,18,1,Quarterly,Credit Card,19,0
+1148,39,19.22,26,0,Monthly,UPI,42,1
+1149,32,54.61,12,4,Monthly,Net Banking,17,0
+1150,4,74.35,11,4,Monthly,Credit Card,45,1
+1151,30,90.05,13,1,Monthly,Debit Card,13,0
+1152,37,61.48,14,1,Monthly,Credit Card,7,0
+1153,23,92.57,16,3,Monthly,UPI,27,0
+1154,39,32.4,11,6,Monthly,Credit Card,10,0
+1155,45,25.93,17,1,Quarterly,Net Banking,34,0
+1156,15,58.89,16,1,Yearly,Debit Card,36,0
+1157,43,67.68,11,3,Monthly,UPI,25,0
+1158,29,59.35,12,3,Monthly,Debit Card,6,0
+1159,36,18.65,5,1,Monthly,Debit Card,24,0
+1160,13,58.22,14,2,Monthly,UPI,18,0
+1161,32,33.91,13,2,Quarterly,Debit Card,23,0
+1162,7,73.39,5,1,Quarterly,Debit Card,6,0
+1163,22,67.33,14,2,Monthly,Credit Card,29,0
+1164,28,41.2,15,2,Monthly,Debit Card,25,0
+1165,2,49.72,10,2,Monthly,Debit Card,55,1
+1166,42,38.82,13,2,Quarterly,Debit Card,17,0
+1167,45,58.75,11,2,Yearly,Debit Card,46,0
+1168,6,79.1,26,1,Monthly,UPI,24,1
+1169,28,40.29,17,1,Monthly,Net Banking,11,1
+1170,28,70.08,20,5,Yearly,Credit Card,26,0
+1171,44,49.39,17,3,Yearly,Debit Card,51,0
+1172,44,44.14,23,3,Monthly,Debit Card,34,0
+1173,20,57.86,15,1,Monthly,UPI,28,0
+1174,30,39.3,20,2,Monthly,Net Banking,3,0
+1175,11,48.93,17,7,Monthly,Debit Card,11,1
+1176,28,36.04,11,2,Monthly,UPI,38,0
+1177,25,99.29,14,2,Monthly,Credit Card,14,0
+1178,39,60.71,9,3,Monthly,Credit Card,51,0
+1179,33,46.01,16,0,Monthly,Debit Card,26,0
+1180,1,64.28,20,2,Quarterly,Debit Card,48,0
+1181,27,57.75,13,2,Monthly,Net Banking,21,0
+1182,13,55.58,19,2,Monthly,Net Banking,54,1
+1183,41,72.28,19,1,Monthly,Debit Card,56,0
+1184,3,75.15,15,2,Monthly,UPI,39,1
+1185,39,49.39,13,1,Yearly,Net Banking,30,0
+1186,6,48.48,14,2,Monthly,Debit Card,59,1
+1187,8,54.5,14,2,Monthly,Net Banking,8,0
+1188,27,13.96,12,5,Quarterly,Debit Card,51,0
+1189,9,29.7,12,2,Monthly,Credit Card,20,0
+1190,37,87.34,16,2,Yearly,Debit Card,48,0
+1191,33,92.9,16,1,Monthly,Credit Card,32,0
+1192,42,55.02,14,1,Monthly,Net Banking,22,0
+1193,44,71.53,15,0,Monthly,Debit Card,59,1
+1194,24,66.23,14,0,Monthly,Net Banking,7,0
+1195,15,121.58,16,2,Quarterly,Credit Card,9,0
+1196,32,82.39,16,4,Quarterly,Debit Card,45,0
+1197,32,57.44,19,2,Monthly,Net Banking,1,0
+1198,24,40.89,24,5,Monthly,Credit Card,29,1
+1199,41,27.87,11,1,Quarterly,Net Banking,8,0
+1200,12,64.07,13,1,Yearly,UPI,56,1
+1201,39,44.87,15,2,Monthly,Credit Card,54,0
+1202,2,31.55,12,0,Monthly,Credit Card,4,0
+1203,3,47.07,19,0,Monthly,Credit Card,35,1
+1204,37,38.37,13,4,Yearly,Debit Card,59,1
+1205,17,93.74,18,3,Monthly,Debit Card,3,0
+1206,2,77.63,14,1,Monthly,Debit Card,54,1
+1207,2,59.84,11,2,Quarterly,UPI,45,1
+1208,28,89.6,11,0,Monthly,UPI,40,0
+1209,23,61.55,17,0,Monthly,Credit Card,7,0
+1210,37,42.77,16,1,Monthly,UPI,27,0
+1211,32,90.46,25,2,Monthly,Net Banking,1,0
+1212,33,70.78,19,2,Monthly,Credit Card,27,0
+1213,1,39.26,24,1,Monthly,Credit Card,16,0
+1214,19,56.19,12,0,Monthly,Net Banking,38,0
+1215,2,42.49,16,3,Monthly,Credit Card,7,0
+1216,44,32.34,13,3,Quarterly,UPI,44,0
+1217,26,78.52,18,3,Quarterly,Debit Card,23,0
+1218,32,98.19,19,5,Monthly,Net Banking,41,0
+1219,6,32.03,17,2,Monthly,UPI,59,1
+1220,32,71.26,16,2,Monthly,Net Banking,11,0
+1221,4,46.99,16,3,Monthly,Net Banking,42,1
+1222,11,50.26,11,2,Monthly,Credit Card,53,0
+1223,17,48.15,16,2,Quarterly,Credit Card,33,0
+1224,38,42.72,12,2,Monthly,UPI,50,1
+1225,24,60.97,16,6,Monthly,Net Banking,36,1
+1226,5,43.38,17,4,Monthly,Credit Card,37,1
+1227,34,65.41,14,1,Quarterly,Credit Card,41,0
+1228,6,59.0,10,6,Monthly,Net Banking,59,0
+1229,22,55.22,18,1,Quarterly,UPI,17,0
+1230,11,41.85,12,3,Monthly,UPI,35,0
+1231,16,48.46,11,1,Yearly,Net Banking,48,0
+1232,33,75.11,11,3,Yearly,UPI,5,0
+1233,9,70.02,8,4,Monthly,Credit Card,48,0
+1234,6,40.45,8,3,Monthly,Net Banking,32,0
+1235,16,61.99,12,3,Monthly,Credit Card,3,0
+1236,29,75.03,20,2,Monthly,Debit Card,52,0
+1237,3,26.61,15,4,Quarterly,Debit Card,47,0
+1238,20,70.87,13,4,Quarterly,UPI,35,0
+1239,36,46.75,16,1,Quarterly,Debit Card,52,0
+1240,19,71.41,15,2,Quarterly,Credit Card,14,0
+1241,26,44.73,11,2,Monthly,Debit Card,48,0
+1242,3,23.9,11,2,Monthly,Credit Card,31,1
+1243,19,27.45,9,2,Quarterly,UPI,31,1
+1244,20,60.96,18,2,Monthly,UPI,17,0
+1245,32,65.19,17,4,Quarterly,Credit Card,24,0
+1246,7,41.91,22,1,Monthly,Debit Card,52,0
+1247,41,72.77,14,1,Monthly,UPI,23,0
+1248,33,26.77,15,1,Yearly,Net Banking,18,0
+1249,40,58.68,15,2,Monthly,UPI,50,1
+1250,39,35.78,9,1,Yearly,Debit Card,54,0
+1251,18,46.96,10,1,Yearly,Net Banking,14,0
+1252,40,60.95,18,3,Quarterly,Debit Card,50,0
+1253,1,42.79,12,2,Quarterly,Credit Card,15,0
+1254,11,52.31,9,1,Monthly,Net Banking,15,0
+1255,28,80.13,16,1,Yearly,Debit Card,6,0
+1256,25,48.46,14,3,Monthly,Net Banking,27,0
+1257,23,76.71,16,0,Monthly,Debit Card,15,0
+1258,31,37.41,22,2,Quarterly,Net Banking,50,0
+1259,30,70.6,14,3,Monthly,Debit Card,36,1
+1260,42,88.83,19,0,Monthly,Credit Card,55,0
+1261,35,10.57,8,3,Monthly,Net Banking,8,0
+1262,7,44.06,11,2,Monthly,Net Banking,15,0
+1263,16,71.54,22,3,Yearly,Net Banking,3,0
+1264,26,55.94,16,2,Monthly,Net Banking,47,0
+1265,2,67.42,11,2,Yearly,Credit Card,13,0
+1266,1,47.92,14,3,Quarterly,Net Banking,41,0
+1267,12,61.73,13,2,Quarterly,UPI,34,0
+1268,5,56.89,25,3,Monthly,Credit Card,24,0
+1269,37,83.36,13,2,Quarterly,UPI,40,0
+1270,32,65.09,14,0,Monthly,Net Banking,32,1
+1271,9,66.75,17,1,Quarterly,Debit Card,32,1
+1272,41,51.76,16,3,Monthly,UPI,30,0
+1273,35,50.25,10,2,Yearly,Net Banking,52,0
+1274,19,51.35,18,3,Yearly,UPI,49,1
+1275,16,67.89,10,1,Monthly,Net Banking,13,0
+1276,3,51.58,13,2,Monthly,Net Banking,1,0
+1277,20,65.8,17,0,Quarterly,Net Banking,34,1
+1278,24,101.51,19,1,Monthly,Debit Card,15,0
+1279,33,77.42,13,1,Yearly,UPI,44,1
+1280,24,53.48,15,0,Monthly,Credit Card,14,1
+1281,11,84.02,14,4,Monthly,Credit Card,57,1
+1282,8,51.84,13,6,Yearly,Credit Card,29,0
+1283,36,19.24,19,4,Quarterly,Credit Card,34,1
+1284,38,39.84,18,3,Quarterly,Net Banking,18,0
+1285,40,22.58,14,1,Monthly,UPI,54,0
+1286,20,52.97,18,4,Quarterly,UPI,7,0
+1287,35,60.37,15,2,Monthly,Debit Card,29,0
+1288,25,93.53,25,3,Quarterly,UPI,55,0
+1289,35,66.54,9,2,Quarterly,UPI,31,1
+1290,25,55.62,14,0,Monthly,UPI,25,0
+1291,29,76.59,9,2,Monthly,Debit Card,38,0
+1292,18,15.78,10,2,Monthly,Credit Card,14,0
+1293,46,64.71,18,3,Quarterly,UPI,8,0
+1294,18,75.42,13,1,Monthly,Debit Card,27,0
+1295,2,30.43,14,0,Quarterly,Debit Card,54,1
+1296,35,82.88,19,1,Monthly,Net Banking,2,0
+1297,16,66.77,17,3,Quarterly,Debit Card,17,0
+1298,41,51.69,12,1,Quarterly,Credit Card,37,0
+1299,36,72.66,14,1,Monthly,UPI,14,0
+1300,33,105.41,17,2,Monthly,Debit Card,25,0
+1301,4,63.64,8,5,Monthly,Credit Card,56,0
+1302,33,64.96,10,4,Quarterly,Debit Card,30,0
+1303,14,50.81,15,2,Quarterly,Debit Card,29,0
+1304,21,43.0,5,2,Monthly,Debit Card,20,0
+1305,20,76.61,18,5,Quarterly,Debit Card,21,0
+1306,8,42.88,8,1,Monthly,Debit Card,53,0
+1307,7,61.43,24,2,Monthly,Credit Card,22,0
+1308,3,50.45,13,1,Yearly,UPI,35,0
+1309,17,69.58,13,3,Monthly,UPI,37,1
+1310,33,66.67,17,0,Monthly,UPI,16,0
+1311,12,80.75,11,0,Monthly,UPI,50,0
+1312,22,49.8,17,2,Monthly,Credit Card,58,1
+1313,22,54.6,12,1,Monthly,Net Banking,49,0
+1314,46,40.42,12,1,Monthly,Net Banking,43,0
+1315,30,51.11,16,2,Quarterly,Credit Card,17,0
+1316,38,67.55,11,1,Monthly,Credit Card,16,0
+1317,38,75.14,16,2,Monthly,Debit Card,58,1
+1318,45,41.56,17,2,Monthly,Debit Card,55,1
+1319,8,77.39,19,3,Monthly,Debit Card,2,0
+1320,27,87.11,16,3,Quarterly,UPI,4,0
+1321,27,68.27,19,1,Yearly,Debit Card,21,0
+1322,34,97.54,10,1,Monthly,Net Banking,39,1
+1323,21,44.52,22,1,Yearly,UPI,34,1
+1324,30,35.11,13,2,Monthly,Debit Card,30,0
+1325,33,24.43,14,2,Monthly,UPI,6,0
+1326,28,89.92,23,1,Monthly,Net Banking,17,0
+1327,47,73.09,10,1,Monthly,Debit Card,39,1
+1328,33,58.89,12,3,Monthly,Net Banking,25,0
+1329,5,65.6,22,1,Quarterly,Net Banking,5,0
+1330,19,37.49,18,5,Monthly,Net Banking,5,0
+1331,4,108.92,19,2,Yearly,Debit Card,20,1
+1332,35,62.58,18,3,Monthly,Credit Card,16,0
+1333,17,62.19,11,0,Monthly,Debit Card,51,0
+1334,44,74.52,6,3,Quarterly,Net Banking,41,0
+1335,28,69.62,10,0,Monthly,Debit Card,37,0
+1336,30,64.48,19,4,Monthly,Net Banking,40,0
+1337,29,44.19,15,1,Quarterly,Credit Card,9,0
+1338,46,69.43,18,2,Yearly,UPI,5,0
+1339,6,97.64,16,3,Quarterly,Credit Card,42,1
+1340,35,86.91,12,1,Quarterly,Credit Card,57,0
+1341,41,91.86,17,0,Quarterly,UPI,2,0
+1342,37,49.78,10,2,Yearly,Debit Card,9,0
+1343,24,40.21,9,2,Monthly,UPI,43,0
+1344,29,57.48,19,2,Monthly,Debit Card,36,0
+1345,46,61.11,16,0,Monthly,Debit Card,22,0
+1346,31,81.88,16,3,Monthly,Net Banking,22,1
+1347,35,26.15,13,5,Quarterly,Net Banking,22,0
+1348,33,90.59,16,1,Quarterly,UPI,34,0
+1349,21,56.84,18,2,Monthly,Credit Card,55,1
+1350,32,51.46,18,2,Monthly,UPI,29,0
+1351,23,39.76,24,6,Quarterly,Debit Card,38,1
+1352,33,26.9,13,1,Monthly,Net Banking,59,1
+1353,3,76.46,13,2,Quarterly,UPI,46,0
+1354,18,61.47,14,1,Monthly,UPI,33,1
+1355,25,34.2,20,1,Monthly,Net Banking,18,0
+1356,42,34.1,14,2,Monthly,Net Banking,7,0
+1357,31,53.28,17,0,Monthly,Net Banking,1,1
+1358,3,93.38,16,4,Quarterly,Debit Card,33,1
+1359,40,54.81,19,2,Yearly,Net Banking,1,0
+1360,46,29.94,16,3,Quarterly,Credit Card,24,0
+1361,24,55.09,17,1,Monthly,UPI,4,0
+1362,32,54.55,16,1,Monthly,Net Banking,4,1
+1363,47,10.0,16,3,Quarterly,Net Banking,18,0
+1364,22,58.91,17,2,Quarterly,Debit Card,27,0
+1365,23,55.38,12,2,Monthly,Debit Card,43,0
+1366,2,73.92,15,0,Monthly,UPI,59,0
+1367,27,96.98,7,1,Quarterly,Credit Card,32,1
+1368,42,82.53,19,2,Monthly,UPI,33,0
+1369,2,54.62,14,0,Monthly,Net Banking,28,0
+1370,26,37.87,13,4,Monthly,Credit Card,42,1
+1371,17,111.47,9,5,Monthly,Credit Card,41,0
+1372,40,61.18,16,0,Yearly,Credit Card,55,1
+1373,33,60.28,17,0,Yearly,Credit Card,36,0
+1374,9,59.52,17,6,Monthly,UPI,6,0
+1375,43,63.96,9,0,Monthly,Debit Card,16,0
+1376,39,57.11,19,1,Monthly,Debit Card,34,0
+1377,29,48.53,16,0,Monthly,Net Banking,23,0
+1378,42,49.06,11,3,Monthly,Debit Card,50,0
+1379,26,59.34,13,2,Quarterly,Debit Card,42,0
+1380,35,49.13,12,3,Monthly,Debit Card,24,0
+1381,25,45.74,12,5,Monthly,Debit Card,56,0
+1382,24,62.13,11,5,Monthly,Net Banking,49,0
+1383,13,54.9,14,2,Monthly,UPI,13,0
+1384,7,90.08,10,3,Monthly,Credit Card,56,1
+1385,36,10.0,18,6,Monthly,Debit Card,18,0
+1386,45,81.83,14,3,Yearly,UPI,54,0
+1387,20,84.92,18,2,Monthly,Debit Card,13,1
+1388,1,18.53,16,3,Monthly,Debit Card,49,1
+1389,8,53.15,18,1,Yearly,Credit Card,37,0
+1390,46,52.57,24,1,Yearly,Credit Card,43,0
+1391,16,31.85,7,4,Monthly,Credit Card,39,0
+1392,14,44.44,12,0,Quarterly,Debit Card,42,0
+1393,12,37.79,21,6,Monthly,Debit Card,17,0
+1394,23,95.05,12,2,Monthly,Debit Card,15,0
+1395,15,78.71,14,3,Monthly,Credit Card,18,0
+1396,28,85.43,8,2,Quarterly,Net Banking,23,0
+1397,34,74.43,4,0,Quarterly,UPI,54,1
+1398,2,37.42,21,1,Monthly,Net Banking,51,0
+1399,32,49.51,15,4,Monthly,Debit Card,30,1
+1400,23,69.79,13,3,Quarterly,Debit Card,58,0
+1401,22,35.56,25,3,Monthly,Net Banking,34,1
+1402,25,74.26,22,5,Monthly,Debit Card,58,1
+1403,22,55.19,14,1,Quarterly,UPI,4,0
+1404,22,52.5,12,4,Quarterly,Debit Card,3,0
+1405,42,74.22,11,1,Quarterly,UPI,7,0
+1406,6,68.89,16,1,Yearly,Net Banking,56,0
+1407,15,52.78,9,1,Monthly,Net Banking,18,0
+1408,43,83.19,11,0,Quarterly,Debit Card,42,0
+1409,37,38.38,20,1,Quarterly,UPI,7,0
+1410,33,72.32,15,4,Monthly,Debit Card,40,1
+1411,8,71.86,8,2,Monthly,Credit Card,6,0
+1412,44,53.81,15,1,Monthly,Credit Card,22,1
+1413,44,66.52,14,1,Monthly,Credit Card,58,1
+1414,5,34.98,11,1,Quarterly,Credit Card,1,0
+1415,39,78.48,14,2,Quarterly,Debit Card,4,0
+1416,4,56.3,17,2,Monthly,Credit Card,46,1
+1417,6,49.55,7,0,Monthly,UPI,49,0
+1418,45,80.98,19,2,Yearly,Net Banking,52,1
+1419,32,45.91,11,1,Monthly,Net Banking,50,0
+1420,30,31.83,10,2,Monthly,Credit Card,43,0
+1421,47,28.87,18,2,Monthly,Credit Card,29,0
+1422,35,72.12,12,0,Monthly,Credit Card,21,0
+1423,40,34.39,15,2,Monthly,Debit Card,26,0
+1424,16,95.1,15,0,Monthly,Net Banking,14,0
+1425,13,18.36,9,3,Monthly,Credit Card,9,1
+1426,42,93.93,19,4,Monthly,UPI,59,0
+1427,30,64.22,11,4,Monthly,Credit Card,47,0
+1428,19,58.07,12,3,Monthly,Net Banking,12,1
+1429,17,49.1,16,3,Quarterly,Credit Card,42,0
+1430,19,67.98,19,2,Quarterly,Net Banking,51,0
+1431,28,59.25,21,0,Monthly,Credit Card,56,0
+1432,26,82.07,10,2,Monthly,UPI,51,0
+1433,37,62.28,19,3,Quarterly,Credit Card,6,0
+1434,26,63.01,10,1,Monthly,UPI,20,0
+1435,23,52.73,17,2,Monthly,UPI,24,0
+1436,9,58.86,14,1,Quarterly,Credit Card,27,0
+1437,12,66.16,19,1,Yearly,UPI,38,0
+1438,1,25.8,26,2,Quarterly,Debit Card,8,0
+1439,1,33.04,17,3,Monthly,Credit Card,1,0
+1440,47,74.87,20,2,Quarterly,Credit Card,54,0
+1441,34,63.42,10,0,Monthly,UPI,49,0
+1442,32,56.32,16,3,Quarterly,UPI,49,0
+1443,25,60.37,11,2,Monthly,Credit Card,24,1
+1444,40,66.95,19,2,Monthly,Debit Card,47,0
+1445,45,49.2,17,0,Quarterly,UPI,7,0
+1446,1,44.43,15,4,Monthly,UPI,19,1
+1447,16,63.92,14,2,Monthly,Net Banking,22,0
+1448,39,40.43,15,2,Yearly,Debit Card,57,0
+1449,5,68.17,13,1,Monthly,Debit Card,55,0
+1450,22,25.95,9,2,Monthly,Credit Card,35,1
+1451,29,80.58,10,2,Monthly,Debit Card,30,0
+1452,3,69.45,14,2,Quarterly,Credit Card,29,0
+1453,12,65.12,17,4,Quarterly,Net Banking,22,0
+1454,26,79.65,13,0,Monthly,Debit Card,11,0
+1455,16,93.31,17,1,Quarterly,UPI,20,0
+1456,37,80.29,17,4,Monthly,Net Banking,29,0
+1457,22,23.18,17,0,Quarterly,Credit Card,51,0
+1458,29,34.41,11,0,Monthly,Net Banking,41,0
+1459,14,47.5,12,3,Monthly,Credit Card,42,1
+1460,28,60.52,12,0,Yearly,Net Banking,34,1
+1461,5,70.35,17,1,Monthly,Credit Card,1,1
+1462,47,45.49,13,0,Monthly,Debit Card,31,1
+1463,30,63.74,19,1,Monthly,UPI,30,0
+1464,46,44.89,17,2,Yearly,Credit Card,48,0
+1465,5,47.77,9,2,Monthly,Net Banking,18,1
+1466,12,31.87,14,1,Monthly,Credit Card,55,1
+1467,16,41.54,15,2,Monthly,Credit Card,58,1
+1468,26,32.97,29,3,Monthly,Credit Card,17,0
+1469,26,40.48,14,0,Monthly,Net Banking,38,1
+1470,21,81.07,12,3,Quarterly,UPI,14,0
+1471,39,41.01,18,1,Yearly,Debit Card,23,0
+1472,36,112.65,19,4,Monthly,UPI,25,1
+1473,33,69.87,20,5,Monthly,Credit Card,15,0
+1474,30,63.7,17,1,Monthly,Net Banking,46,0
+1475,37,42.83,9,1,Monthly,UPI,56,0
+1476,23,74.01,13,4,Yearly,Credit Card,22,0
+1477,10,48.49,12,1,Monthly,Debit Card,3,1
+1478,5,62.44,18,1,Monthly,Debit Card,56,1
+1479,36,111.2,17,3,Quarterly,Debit Card,55,0
+1480,34,58.08,21,2,Monthly,Credit Card,19,0
+1481,31,82.99,8,0,Quarterly,Net Banking,57,1
+1482,10,45.94,19,1,Monthly,UPI,44,1
+1483,19,59.3,20,2,Quarterly,Debit Card,34,1
+1484,32,95.42,16,1,Yearly,Credit Card,35,0
+1485,1,47.46,17,4,Quarterly,Credit Card,50,1
+1486,5,96.25,20,3,Yearly,UPI,1,0
+1487,45,74.16,15,0,Monthly,Debit Card,52,0
+1488,4,48.75,13,2,Monthly,Credit Card,21,1
+1489,16,72.65,18,4,Quarterly,UPI,29,0
+1490,24,79.45,21,2,Monthly,Net Banking,6,0
+1491,16,72.44,16,1,Monthly,Net Banking,37,1
+1492,2,28.6,16,2,Monthly,Net Banking,1,0
+1493,28,45.46,12,2,Monthly,Debit Card,51,0
+1494,32,55.05,9,2,Monthly,UPI,1,0
+1495,27,58.51,15,1,Monthly,UPI,27,0
+1496,20,72.41,24,0,Quarterly,Credit Card,21,0
+1497,24,63.55,18,3,Monthly,Credit Card,53,1
+1498,12,33.29,17,6,Monthly,Credit Card,16,0
+1499,35,67.6,12,1,Monthly,UPI,44,0
+1500,33,72.21,15,2,Monthly,Credit Card,59,1
